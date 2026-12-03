@@ -1,4 +1,4 @@
-# HP DeskJet F4180 Driver for macOS Tahoe
+# HP DeskJet F4180 Driver for macOS Tahoe 26.6.1
 
 A community-built driver for HP DeskJet F4100 series printers on modern macOS systems.
 
