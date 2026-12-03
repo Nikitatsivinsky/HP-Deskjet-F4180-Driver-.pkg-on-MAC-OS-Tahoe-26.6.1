@@ -6,7 +6,7 @@ This project brings the HP DeskJet F4180 back to life on modern Macs using Apple
 
 ## Download
 
-**[Download the latest HP DeskJet F4100 Driver (.pkg)](https://github.com/Nikitatsivinsky/HP-Deskjet-F4180-Driver-.pkg-on-Tahoe-26.6.1/releases/latest)**
+**[Download the latest HP DeskJet F4100 Driver (.pkg)](https://github.com/Nikitatsivinsky/HP-Deskjet-F4180-Driver-.pkg-on-Tahoe-26.6.1/blob/main/HP-DeskJet-F4100-Driver-1.0.0.pkg)**
 
 Download the installer from the Releases section.
 
@@ -32,6 +32,8 @@ The included PPD supports the HP DeskJet F4100 series. HP DeskJet F4180 has been
 6. Enter your administrator password when requested.
 
 The installer copies the driver, the required JPEG library and the printer's PPD profile. It also attempts to detect the connected USB printer and create a print queue automatically.
+
+
 
 ## Important: Manual printer setup
 
