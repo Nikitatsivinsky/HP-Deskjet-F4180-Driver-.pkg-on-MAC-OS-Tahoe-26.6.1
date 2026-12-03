@@ -6,7 +6,7 @@ This project brings the HP DeskJet F4180 back to life on modern Macs using Apple
 
 ## Download
 
-**[Download the latest HP DeskJet F4100 Driver (.pkg)](https://github.com/Nikitatsivinsky/HP-Deskjet-F4180-Driver-.pkg-on-Tahoe-26.6.1/blob/main/HP-DeskJet-F4100-Driver-1.0.0.pkg)**
+**[Download the latest HP DeskJet F4100 Driver (.pkg)](https://github.com/Nikitatsivinsky/HP-Deskjet-F4180-Driver-.pkg-on-Tahoe-26.6.1/raw/refs/heads/main/HP-DeskJet-F4100-Driver-1.0.0.pkg)**
 
 Download the installer from the Releases section.
 
